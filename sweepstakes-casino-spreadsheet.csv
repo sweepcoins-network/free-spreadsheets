@@ -1,0 +1,6 @@
+Date,Casino,Type,SC in,Spent ($),Paid out ($),Status,Date credited or paid,Method,Notes,,Totals,
+2027-01-04,Example Casino (delete this row),Daily bonus,0.3,,,Credited,2027-01-04,,Day 1 of streak,,SC received,=SUM(D2:D5000)
+2027-01-04,Example Casino (delete this row),Mail-in letter,,0.82,,Waiting,,USPS,Request code used,,Spent ($),=SUM(E2:E5000)
+2027-01-05,Example Casino (delete this row),Purchase,10,9.99,,Done,2027-01-05,Debit card,,,Paid out ($),=SUM(F2:F5000)
+2027-01-06,Example Casino (delete this row),Redemption,,,,Waiting,,Bank transfer,Asked for $50,,Paid out minus spent ($),=M4-M3
+,,,,,,,,,,,Still waiting,"=COUNTIF(G2:G5000,""Waiting"")"
